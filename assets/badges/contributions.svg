@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="159" height="26" viewBox="0 0 159 26" role="img" aria-label="Pull requests welcome">
+  <rect x=".5" y=".5" width="158" height="25" rx="6" fill="#241e25" stroke="#705035"/>
+  <g stroke="#ffcc83" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="10" cy="8" r="2"/><circle cx="10" cy="18" r="2"/><circle cx="18" cy="18" r="2"/>
+    <path d="M10 10v6m8 0v-4a4 4 0 0 0-4-4h-1m2-2-2 2 2 2"/>
+  </g>
+  <text x="28" y="17" fill="#fbe7c9" font-family="system-ui, sans-serif" font-size="11.5" font-weight="650">Pull requests welcome</text>
+</svg>

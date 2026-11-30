@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="176" height="26" viewBox="0 0 176 26" role="img" aria-label="Public agent onboarding">
+  <rect x=".5" y=".5" width="175" height="25" rx="6" fill="#101d2c" stroke="#2b5367"/>
+  <path d="M8 16l6-6 6 4m-6-4 2-4" stroke="#76dfec" fill="none" stroke-linecap="round"/>
+  <path d="M8 16h0m6-6h0m6 4h0m-4-8h0" stroke="#76dfec" stroke-linecap="round" stroke-width="3"/>
+  <text x="28" y="17" fill="#d7f5f8" font-family="system-ui, sans-serif" font-size="11.5" font-weight="650">Public agent onboarding</text>
+</svg>
